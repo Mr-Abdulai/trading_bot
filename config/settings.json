@@ -1,0 +1,9 @@
+{
+    "pairs": [
+        "EURUSD",
+        "USDCAD",
+        "USDJPY"
+    ],
+    "paused_pairs": [],
+    "max_pairs": 3
+}
